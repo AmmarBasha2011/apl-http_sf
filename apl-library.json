@@ -1,20 +1,20 @@
 {
-  "name": "http_sf",
-  "package": "http-sf",
-  "version": "1.0.0",
-  "title": "مكتبة http_sf — مكتبة http_sf للغة APL للغة APL",
-  "description": "مكتبة http_sf للغة APL. كلمات عربية للغة APL تلف حزمة http_sf.",
-  "entry": "http_sf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "http-sf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "http_sf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-http_sf"
+ "name": "http_sf",
+ "package": "http-sf",
+ "version": "1.0.0",
+ "title": "مكتبة http_sf للغة APL",
+ "description": "مكتبة http_sf للغة APL. كلمات عربية للغة APL تلف حزمة http_sf.",
+ "entry": "http_sf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "http-sf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "http_sf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-http_sf"
 }
